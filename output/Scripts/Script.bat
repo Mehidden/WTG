@@ -14,7 +14,7 @@ set color=%ESC%[48;2;
 %=Do not remove this line=%
 )
 
-call videos/Never.bat 224 8
+call videos/Never.bat 320 8
 echo %color%0;0;0m
 cls
 

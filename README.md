@@ -1,10 +1,47 @@
 # WTG
 ### Trying my hand at graphics on the windows terminal
 
-Just a simple gradient test, video test, and image test
+Windows Terminal Graphics takes advantage of conhosts ability(that seems to have been lost in the new windows terminal) to set the font size in the shortcut, once it's set to a small number you can set background colors for each pixel and draw the images with 2 spaces representing a pixel.
 
-To start it run "run.bat", you can run "run2.bat" if you want, but it'll display wrong
+## Running:
 
-"run.bat" along with the shortcut sets up the terminal in the correct way while "run2.bat" actually handles the display
+By default it's a simple gradient test, video test, and image test
 
-It takes advantage of conhosts ability(that seems to have been lost in the new windows terminal) to set the font size in the shortcut which I then hex edited to make smaller than it usually allows, after that it was pretty easy to get a decent display into the windows terminal
+All files to run are in /output/
+
+To start it run "run.bat"
+
+"run.bat" along with the shortcut sets up the terminal in the correct way while "Script.bat" actually handles the display of images
+
+## Compiling:
+
+All files to compile are in /Compile/
+
+run "python_setup.bat" to download libraries
+
+run "python_run.bat" to compile everything(or update)
+
+### Images:
+
+The folder /Project/ hosts all the images in /Graphics/ and catagorises the different type of images you can use
+
+I have only tested gifs as "videos"
+
+### Scripting:
+
+The folder /Scripts/ should host all the .bat files you need to run whatever
+
+Script.bat is the file ran on startup
+
+To render images in this you should use "call images/{name}.bat {xPos} {yPos}"
+
+To render colorable images you should use "call colorableImages/{name}.bat {r} {b} {g} {xPos} {yPos}"
+
+Videos works exactly like images but videos/ "call videos/{name}.bat {xPos} {yPos}"
+
+
+## update 1:
+
+* Finally released the tools, after heavy rewrite for ease of use
+* Major rewrite of README.md
+* I lost my original copy of my test and quit png so they're different and worse. I couldn't find the font either :/
