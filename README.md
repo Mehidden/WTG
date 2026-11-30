@@ -3,6 +3,8 @@
 
 Windows Terminal Graphics takes advantage of conhosts ability(that seems to have been lost in the new windows terminal) to set the font size in the shortcut, once it's set to a small number you can set background colors for each pixel and draw the images with 2 spaces representing a pixel.
 
+[![Video Title](https://img.youtube.com/vi/Z2WPbo5TMSM/hqdefault.jpg)](https://www.youtube.com/watch?v=Z2WPbo5TMSM)
+
 ## Running:
 
 By default it's a simple gradient test, video test, and image test
